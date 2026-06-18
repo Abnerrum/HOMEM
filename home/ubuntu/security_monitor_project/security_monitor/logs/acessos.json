@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2026-06-18T15:47:03.059058",
+    "tipo": "LOGIN_OK",
+    "usuario": "Dev Abner Luiz",
+    "sucesso": true,
+    "plataforma": "Windows",
+    "rede": {
+      "ip_local": "192.168.24.122",
+      "hostname": "DESKTOP-38HJG8S",
+      "interfaces": [
+        {
+          "interface": "Ethernet",
+          "ip": "192.168.24.122"
+        },
+        {
+          "interface": "Conexão Local* 1",
+          "ip": "169.254.41.96"
+        },
+        {
+          "interface": "Conexão Local* 10",
+          "ip": "169.254.182.173"
+        },
+        {
+          "interface": "Wi-Fi",
+          "ip": "169.254.152.22"
+        }
+      ]
+    },
+    "detalhes": {
+      "foto": "C:\\Users\\lenovo\\Documents\\home\\ubuntu\\security_monitor_project\\security_monitor\\fotos\\tentativa_login_20260618_154656.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-06-18T15:54:00.711198",
+    "tipo": "LOGIN_OK",
+    "usuario": "Dev Abner Luiz",
+    "sucesso": true,
+    "plataforma": "Windows",
+    "rede": {
+      "ip_local": "192.168.24.122",
+      "hostname": "DESKTOP-38HJG8S",
+      "interfaces": [
+        {
+          "interface": "Ethernet",
+          "ip": "192.168.24.122"
+        },
+        {
+          "interface": "Conexão Local* 1",
+          "ip": "169.254.41.96"
+        },
+        {
+          "interface": "Conexão Local* 10",
+          "ip": "169.254.182.173"
+        },
+        {
+          "interface": "Wi-Fi",
+          "ip": "169.254.152.22"
+        }
+      ]
+    },
+    "detalhes": {
+      "foto": "C:\\Users\\lenovo\\Documents\\home\\ubuntu\\security_monitor_project\\security_monitor\\fotos\\tentativa_login_20260618_155357.jpg"
+    }
+  }
+]
