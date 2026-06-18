@@ -1,0 +1,9 @@
+{
+  "senha_hash": "c77639710bd89eea8855346472b0eb9175987e0eaeb35df92b1712ca09215f05",
+  "usuario_principal": "Dev Abner Luiz",
+  "criado_em": "2026-06-18T11:04:27.512698",
+  "max_tentativas": 3,
+  "camera_ativa": true,
+  "tentativas_falha": 0,
+  "face_ref_path": "fotos\\face\\face_referencia.jpg"
+}
